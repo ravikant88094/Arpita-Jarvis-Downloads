@@ -28,7 +28,7 @@ Speech recognition uses the recognition service installed on your Android device
 PERMISSIONS
 Microphone access is used for voice commands. Contacts access is requested only when you ask ARPITA AI to find a contact for a call or WhatsApp message. Accessibility access is optional and only used for the user-started feature that reads visible text in an open WhatsApp chat. ARPITA AI does not send messages automatically; you review and send them in WhatsApp.
 
-Privacy policy: https://ravikant88094.github.io/Arpita-Jarvis-Downloads/privacy-policy.html
+Privacy policy: https://github.com/ravikant88094/Arpita-Jarvis-Downloads/blob/main/PRIVACY.md
 
 ## Suggested category
 
